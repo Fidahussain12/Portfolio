@@ -9703,3 +9703,8 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
+
+/* Portfolio refresh — accessible focus and smooth theme overrides */
+:focus-visible{outline:3px solid #70e1c1!important;outline-offset:3px}
+::selection{background:#70e1c1;color:#08131d}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
